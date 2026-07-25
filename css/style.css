@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+html {
+    font-size:100%;
+}
+
+body {
+    background-image: url(haikei.jpg);
+    background-size: cover;
+    text-align: center;
+}
+
+
+p{
+    font-size: 40px;    
+}
+
+
+.name {
+    font-size: 50px;
+}
+.comment{
+    font-size: 30px;
+}
+bg-image {
+    background-image: image-set(
+        url("normal-haikei.jpg")1x,
+        url("high-haikei.jpg")2x)
+}
+
+
+body {
+    background-image: url(haikei.jpg);
+    background-size: cover;
+    text-align: center;
+}

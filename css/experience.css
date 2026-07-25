@@ -1,0 +1,31 @@
+@charset    "UTF-8";
+
+html {
+    font-size:100%;
+}
+body {
+    background-image: url(../img/images.jpg);
+    background-size: cover;
+    text-align: center;
+    color: rgba(245, 240, 240, 0.935);
+    font-size: 300%;
+}
+img {
+    max-width: 50%;
+}
+h1 {
+    text-align: middle;
+    font-size: 230%;
+}
+h2 {
+    text-align:middle;
+    font-size: 130%;
+}
+nav {
+    text-align: middle;
+    font-size: 90%;
+    color: black;
+}
+a {
+    color: white;
+}
